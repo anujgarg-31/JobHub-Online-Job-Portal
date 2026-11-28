@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recruiter Dashboard - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            JobHub
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recruiter-dashboard.html">Dashboard</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <section class="dashboard">
+
+        <h1>Recruiter Dashboard 👔</h1>
+
+        <p class="dashboard-subtitle">
+            Manage your jobs and applications from one place.
+        </p>
+
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <h2>➕ Post a Job</h2>
+
+                <p>
+                    Create and publish a new job opportunity.
+                </p>
+
+                <button onclick="window.location.href='post-job.html'">
+                    Post Job
+                </button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>💼 My Jobs</h2>
+
+                <p>
+                    View and manage the jobs you have posted.
+                </p>
+
+                <button onclick="window.location.href='jobs.html'">
+                    View Jobs
+                </button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>👥 Applicants</h2>
+
+                <p>
+                    View candidates who applied for your jobs.
+                </p>
+<button onclick="window.location.href='applicants.html'">
+    View Applicants
+</button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>📊 Applications</h2>
+
+                <p>
+                    Track and manage candidate applications.
+                </p>
+
+                <button onclick="window.location.href='applicants.html'">
+    Manage Applications
+</button>
+            </div>
+
+        </div>
+
+    </section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

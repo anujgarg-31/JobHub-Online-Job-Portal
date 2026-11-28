@@ -1,0 +1,25 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# Private configuration - never commit
+application-local.properties
+.env
+
+# IDE
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+.idea
+*.iws
+*.iml
+*.ipr
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+.vscode/

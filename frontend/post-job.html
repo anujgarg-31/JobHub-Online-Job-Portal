@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Post a Job - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar recruiter-navbar">
+
+        <div class="logo">
+            💼 <span>Job</span>Hub
+        </div>
+
+        <div class="nav-links">
+            <a href="recruiter-dashboard.html">⌂ Dashboard</a>
+            <a href="post-job.html" class="active">💼 Post Job</a>
+            <a href="applicants.html">👥 Applicants</a>
+            <a href="#" onclick="logout()">↪ Logout</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Post Job Section -->
+    <section class="post-job-page">
+
+        <div class="post-job-card">
+
+            <!-- Header -->
+            <div class="post-job-header">
+
+                <div class="post-job-icon">
+                    💼
+                </div>
+
+                <div>
+                    <h1>Post a New Job</h1>
+
+                    <p>
+                        Find the right talent by creating a new job opportunity.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Form -->
+            <form id="postJobForm" class="new-job-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="jobTitle">
+                            💼 Job Title <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="jobTitle"
+                            placeholder="e.g. Software Developer"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="company">
+                            🏢 Company Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="company"
+                            placeholder="e.g. Microsoft"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="jobLocation">
+                            📍 Location <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="jobLocation"
+                            placeholder="e.g. Noida, India"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="salary">
+                            ₹ Salary (Annual) <span>*</span>
+                        </label>
+
+                        <input
+                            type="number"
+                            id="salary"
+                            placeholder="e.g. 700000"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                    <label for="description">
+                        📄 Job Description <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="description"
+                        rows="5"
+                        placeholder="Describe the job role, responsibilities, required skills, etc..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-bottom">
+
+                    <div class="form-group">
+
+                        <label for="experience">
+                            🕐 Experience <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="experience"
+                            placeholder="e.g. 0-2 years"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="post-job-button">
+                        🚀 Post Job
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

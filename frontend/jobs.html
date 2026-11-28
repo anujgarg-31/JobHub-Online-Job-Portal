@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Jobs - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            JobHub
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="jobseeker-dashboard.html">Dashboard</a>
+            <a href="profile.html">Profile</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Jobs Section -->
+    <section class="jobs-section">
+
+        <h1>Find Your Dream Job 🔍</h1>
+
+        <p class="jobs-subtitle">
+            Explore the latest job opportunities.
+        </p>
+
+
+        <!-- Search Box -->
+        <div class="job-search-box">
+
+            <input
+                type="text"
+                id="jobSearch"
+                placeholder="Search by job title..."
+            >
+
+            <input
+                type="text"
+                id="locationSearch"
+                placeholder="Search by location..."
+            >
+
+            <button id="searchJobsButton">
+                Search
+            </button>
+            <button id="sortSalaryButton">
+    Sort by Salary ↓
+</button>
+
+        </div>
+
+
+        <!-- Jobs will appear here -->
+        <div id="jobsContainer">
+
+        </div>
+
+        <div id="jobDetailsContainer"></div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

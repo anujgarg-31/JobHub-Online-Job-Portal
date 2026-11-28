@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Seeker Dashboard - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            JobHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="jobseeker-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="#" onclick="logout(); return false;">
+                Logout
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <h1>Welcome to JobHub 👋</h1>
+
+        <p class="dashboard-subtitle">
+            Manage your job search from one place.
+        </p>
+
+
+        <!-- Dashboard Cards -->
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <h2>👤 My Profile</h2>
+
+                <p>
+                    View and update your personal information.
+                </p>
+
+                <button onclick="window.location.href='profile.html'">
+    View Profile
+</button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>🔍 Search Jobs</h2>
+
+                <p>
+                    Find jobs that match your skills and interests.
+                </p>
+
+                <button onclick="window.location.href='jobs.html'">
+    Search Jobs
+</button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>💼 Available Jobs</h2>
+
+                <p>
+                    Explore the latest job opportunities.
+                </p>
+
+                <button onclick="window.location.href='jobs.html'">
+    View Jobs
+</button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h2>📄 Applied Jobs</h2>
+
+                <p>
+                    Check the jobs you have already applied for.
+                </p>
+
+                <button onclick="window.location.href='my-applications.html'">
+    My Applications
+</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

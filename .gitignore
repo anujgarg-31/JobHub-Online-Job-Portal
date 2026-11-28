@@ -1,0 +1,25 @@
+# Build output
+target/
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+
+# Private configuration - never commit passwords
+.env
+application-local.properties
+jobportal/application-local.properties
+
+# IDE / OS files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp

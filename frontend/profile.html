@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-page">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar profile-navbar">
+
+        <a href="index.html" class="profile-logo">
+            💼 <span>Job</span>Hub
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="jobseeker-dashboard.html">Dashboard</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="#" onclick="logout(); return false;">Logout ↗</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Profile Section -->
+    <main class="profile-main">
+
+        <div class="profile-heading">
+            <span class="profile-heading-icon">👤</span>
+
+            <div>
+                <h1>My Profile</h1>
+                <p>Manage and view your personal information.</p>
+            </div>
+        </div>
+
+
+        <!-- Profile Card -->
+        <section class="profile-card">
+
+            <div class="profile-card-header">
+
+                <div class="profile-avatar">
+                    👤
+                </div>
+
+                <div>
+                    <h2 id="profileCardName">Loading...</h2>
+                    <p id="profileCardRole">Job Seeker</p>
+                </div>
+
+                <span class="profile-badge">
+                    ✓ Registered
+                </span>
+
+            </div>
+
+
+            <div class="profile-divider"></div>
+
+
+            <h3 class="profile-details-title">
+                Personal Information
+            </h3>
+
+
+            <div class="profile-details-grid">
+
+                <div class="profile-info-box">
+                    <div class="profile-info-icon">👤</div>
+
+                    <div>
+                        <span class="profile-label">Full Name</span>
+                        <p id="profileName">Loading...</p>
+                    </div>
+                </div>
+
+
+                <div class="profile-info-box">
+                    <div class="profile-info-icon">✉️</div>
+
+                    <div>
+                        <span class="profile-label">Email Address</span>
+                        <p id="profileEmail">Loading...</p>
+                    </div>
+                </div>
+
+
+                <div class="profile-info-box">
+                    <div class="profile-info-icon">💼</div>
+
+                    <div>
+                        <span class="profile-label">Account Role</span>
+                        <p id="profileRole">Loading...</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="profile-note">
+                <span>🔒</span>
+
+                <p>
+                    Your profile information is displayed using your
+                    currently logged-in account.
+                </p>
+            </div>
+
+
+            <div class="profile-actions">
+
+                <a href="jobseeker-dashboard.html"
+                   class="profile-back-button">
+                    ← Back to Dashboard
+                </a>
+
+                <button type="button"
+                        class="profile-logout-button"
+                        onclick="logout()">
+                    Logout
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <p class="profile-footer">
+            © 2026 JobHub · Your career journey starts here.
+        </p>
+
+    </main>
+
+
+    <!-- Existing JobHub JavaScript -->
+    <script src="script.js"></script>
+
+    <script>
+
+        // Get the currently logged-in user
+        const storedUser = localStorage.getItem("loggedInUser");
+
+        if (storedUser) {
+
+            const user = JSON.parse(storedUser);
+
+            // Display the user's name
+            document.getElementById("profileName").textContent =
+                user.name || "Not available";
+
+            document.getElementById("profileCardName").textContent =
+                user.name || "Job Seeker";
+
+            // Display the user's email
+            document.getElementById("profileEmail").textContent =
+                user.email || "Not available";
+
+            // Display the user's role
+            const formattedRole =
+                user.role === "jobseeker"
+                    ? "Job Seeker"
+                    : user.role === "recruiter"
+                        ? "Recruiter"
+                        : user.role || "Not available";
+
+            document.getElementById("profileRole").textContent =
+                formattedRole;
+
+            document.getElementById("profileCardRole").textContent =
+                formattedRole;
+
+        } else {
+
+            alert("Please login first.");
+
+            window.location.href = "login.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

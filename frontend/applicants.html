@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Applicants - JobHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar recruiter-navbar">
+
+        <div class="logo">
+            💼 <span>Job</span>Hub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="recruiter-dashboard.html">
+                ⌂ Dashboard
+            </a>
+
+            <a href="post-job.html">
+                💼 Post Job
+            </a>
+
+            <a href="applicants.html" class="active">
+                👥 Applicants
+            </a>
+
+            <a href="#" onclick="logout()">
+                ↪ Logout
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Applicants Page -->
+
+    <section class="applicants-page">
+
+        <div class="applicants-header">
+
+            <div>
+
+                <h1>
+                    Job Applicants 👥
+                </h1>
+
+                <p>
+                    Review candidates who have applied for your job opportunities.
+                </p>
+
+            </div>
+
+            <div class="applicant-count-box">
+
+                <span>👥</span>
+
+                <div>
+                    <strong id="applicantCount">--</strong>
+                    <small>Applicants</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Applicants Container -->
+
+        <div id="applicantsContainer">
+
+            <div class="loading-applicants">
+                Loading applicants...
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
